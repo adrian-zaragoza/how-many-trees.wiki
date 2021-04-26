@@ -1,4 +1,3 @@
-# Functionality and MVP
 
 Users will be able to:
 * Scroll down the page to see the four carbon footprint activities.
